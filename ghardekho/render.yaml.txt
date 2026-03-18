@@ -1,0 +1,11 @@
+# render.yaml
+services:
+  - type: web
+    name: ghardekho
+    env: static
+    buildCommand: ""
+    staticPublishPath: .
+    headers:
+      - path: /*
+        name: Cache-Control
+        value: public, max-age=86400
